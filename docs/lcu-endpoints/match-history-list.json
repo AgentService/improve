@@ -1,0 +1,160 @@
+{
+  "_endpoint": "GET /lol-match-history/v1/products/lol/{puuid}/matches?begIndex=0&endIndex=30",
+  "_description": "Returns list of recent matches (basic info only, single participant = current player)",
+
+  "games": {
+    "gameBeginDate": "2024-01-01T00:00:00.000Z",
+    "gameCount": 30,
+    "gameEndDate": "2024-12-31T23:59:59.999Z",
+    "gameIndexBegin": 0,
+    "gameIndexEnd": 30,
+    "games": [
+      {
+        "gameId": 1234567890,
+        "gameCreation": 1704067200000,
+        "gameCreationDate": "2024-01-01T00:00:00.000Z",
+        "gameDuration": 1845,
+        "gameMode": "CLASSIC",
+        "gameType": "MATCHED_GAME",
+        "gameVersion": "14.1.123.4567",
+        "mapId": 11,
+        "platformId": "NA1",
+        "queueId": 420,
+        "seasonId": 13,
+
+        "_note_participants": "Only contains current player's data",
+        "participants": [
+          {
+            "participantId": 0,
+            "championId": 103,
+            "teamId": 100,
+            "spell1Id": 4,
+            "spell2Id": 14,
+            "highestAchievedSeasonTier": "DIAMOND",
+
+            "stats": {
+              "win": true,
+              "kills": 8,
+              "deaths": 2,
+              "assists": 12,
+
+              "totalMinionsKilled": 185,
+              "neutralMinionsKilled": 15,
+
+              "goldEarned": 14500,
+              "goldSpent": 13200,
+
+              "totalDamageDealt": 125000,
+              "totalDamageDealtToChampions": 28500,
+              "totalDamageTaken": 18000,
+              "magicDamageDealt": 95000,
+              "magicDamageDealtToChampions": 22000,
+              "physicalDamageDealt": 25000,
+              "physicalDamageDealtToChampions": 5000,
+              "trueDamageDealt": 5000,
+              "trueDamageDealtToChampions": 1500,
+
+              "largestKillingSpree": 5,
+              "largestMultiKill": 2,
+              "killingSprees": 2,
+              "doubleKills": 1,
+              "tripleKills": 0,
+              "quadraKills": 0,
+              "pentaKills": 0,
+              "unrealKills": 0,
+
+              "totalHeal": 3500,
+              "totalUnitsHealed": 2,
+              "damageSelfMitigated": 12000,
+
+              "visionScore": 42,
+              "wardsPlaced": 15,
+              "wardsKilled": 5,
+              "visionWardsBoughtInGame": 3,
+              "sightWardsBoughtInGame": 0,
+
+              "firstBloodKill": false,
+              "firstBloodAssist": true,
+              "firstTowerKill": false,
+              "firstTowerAssist": true,
+              "firstInhibitorKill": false,
+              "firstInhibitorAssist": false,
+
+              "totalTimeCrowdControlDealt": 85,
+              "timeCCingOthers": 25,
+
+              "_note_items": "item0-item6 (item6 is trinket slot)",
+              "item0": 3157,
+              "item1": 3020,
+              "item2": 3089,
+              "item3": 3165,
+              "item4": 3135,
+              "item5": 0,
+              "item6": 3340,
+
+              "_note_runes": "perk0 = keystone, perk1-3 = primary tree, perk4-5 = secondary tree",
+              "perk0": 8112,
+              "perk1": 8126,
+              "perk2": 8138,
+              "perk3": 8135,
+              "perk4": 8233,
+              "perk5": 8236,
+              "perkPrimaryStyle": 8100,
+              "perkSubStyle": 8200,
+              "statPerk0": 5008,
+              "statPerk1": 5008,
+              "statPerk2": 5001,
+
+              "playerScore0": 0,
+              "playerScore1": 0,
+              "playerScore2": 0,
+              "playerScore3": 0,
+              "playerScore4": 0,
+              "playerScore5": 0,
+              "playerScore6": 0,
+              "playerScore7": 0,
+              "playerScore8": 0,
+              "playerScore9": 0
+            }
+          }
+        ],
+
+        "_note_participantIdentities": "Empty in this endpoint",
+        "participantIdentities": [],
+
+        "_note_teams": "Basic team info",
+        "teams": [
+          {
+            "teamId": 100,
+            "win": "Win",
+            "firstBlood": true,
+            "firstTower": true,
+            "firstInhibitor": true,
+            "firstBaron": true,
+            "firstDragon": true,
+            "firstRiftHerald": true,
+            "towerKills": 9,
+            "inhibitorKills": 2,
+            "baronKills": 1,
+            "dragonKills": 3,
+            "riftHeraldKills": 2,
+            "vilemawKills": 0,
+            "dominionVictoryScore": 0,
+            "bans": [
+              { "championId": 157, "pickTurn": 1 },
+              { "championId": 238, "pickTurn": 2 },
+              { "championId": 92, "pickTurn": 3 },
+              { "championId": 39, "pickTurn": 4 },
+              { "championId": 64, "pickTurn": 5 }
+            ]
+          },
+          {
+            "teamId": 200,
+            "win": "Fail",
+            "_note": "Similar structure to team 100"
+          }
+        ]
+      }
+    ]
+  }
+}

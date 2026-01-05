@@ -1,0 +1,27 @@
+{
+  "_endpoint": "GET /lol-summoner/v1/current-summoner",
+  "_description": "Returns the currently logged-in summoner's info",
+
+  "accountId": 12345678,
+  "displayName": "OldSummonerName",
+  "gameName": "PlayerName",
+  "tagLine": "NA1",
+  "internalName": "playername",
+  "nameChangeFlag": false,
+  "percentCompleteForNextLevel": 42,
+  "privacy": "PUBLIC",
+  "profileIconId": 5367,
+  "puuid": "abc123-def456-ghi789-jkl012-mno345",
+  "rerollPoints": {
+    "currentPoints": 500,
+    "maxRolls": 2,
+    "numberOfRolls": 2,
+    "pointsCostToRoll": 250,
+    "pointsToReroll": 250
+  },
+  "summonerId": 87654321,
+  "summonerLevel": 250,
+  "unnamed": false,
+  "xpSinceLastLevel": 1234,
+  "xpUntilNextLevel": 2880
+}

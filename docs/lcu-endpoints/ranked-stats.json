@@ -1,0 +1,88 @@
+{
+  "_endpoint": "GET /lol-ranked/v1/current-ranked-stats",
+  "_description": "Returns ranked stats for all queue types",
+
+  "earnedRegaliaRewardIds": [],
+  "highestPreviousSeasonAchievedDivision": "I",
+  "highestPreviousSeasonAchievedTier": "DIAMOND",
+  "highestPreviousSeasonEndDivision": "I",
+  "highestPreviousSeasonEndTier": "DIAMOND",
+  "highestRankedEntry": {
+    "division": "I",
+    "highestDivision": "I",
+    "highestTier": "DIAMOND",
+    "isProvisional": false,
+    "leaguePoints": 75,
+    "losses": 45,
+    "miniSeriesProgress": "",
+    "previousSeasonAchievedDivision": "I",
+    "previousSeasonAchievedTier": "DIAMOND",
+    "previousSeasonEndDivision": "I",
+    "previousSeasonEndTier": "DIAMOND",
+    "provisionalGameThreshold": 0,
+    "provisionalGamesRemaining": 0,
+    "queueType": "RANKED_SOLO_5x5",
+    "ratedRating": 0,
+    "ratedTier": "NONE",
+    "tier": "DIAMOND",
+    "warnings": null,
+    "wins": 78
+  },
+  "highestRankedEntrySR": {
+    "_note": "Same structure as highestRankedEntry"
+  },
+  "queueMap": {
+    "RANKED_SOLO_5x5": {
+      "_note": "Same structure as queue object below"
+    },
+    "RANKED_FLEX_SR": {
+      "_note": "Same structure as queue object below"
+    }
+  },
+  "queues": [
+    {
+      "division": "I",
+      "highestDivision": "I",
+      "highestTier": "DIAMOND",
+      "isProvisional": false,
+      "leaguePoints": 75,
+      "losses": 45,
+      "miniSeriesProgress": "",
+      "previousSeasonAchievedDivision": "I",
+      "previousSeasonAchievedTier": "DIAMOND",
+      "previousSeasonEndDivision": "I",
+      "previousSeasonEndTier": "DIAMOND",
+      "provisionalGameThreshold": 5,
+      "provisionalGamesRemaining": 0,
+      "queueType": "RANKED_SOLO_5x5",
+      "ratedRating": 0,
+      "ratedTier": "NONE",
+      "tier": "DIAMOND",
+      "warnings": null,
+      "wins": 78
+    },
+    {
+      "division": "III",
+      "highestDivision": "II",
+      "highestTier": "PLATINUM",
+      "isProvisional": false,
+      "leaguePoints": 25,
+      "losses": 12,
+      "miniSeriesProgress": "",
+      "previousSeasonAchievedDivision": "IV",
+      "previousSeasonAchievedTier": "PLATINUM",
+      "previousSeasonEndDivision": "IV",
+      "previousSeasonEndTier": "PLATINUM",
+      "provisionalGameThreshold": 5,
+      "provisionalGamesRemaining": 0,
+      "queueType": "RANKED_FLEX_SR",
+      "ratedRating": 0,
+      "ratedTier": "NONE",
+      "tier": "PLATINUM",
+      "warnings": null,
+      "wins": 20
+    }
+  ],
+  "rankedRegaliaLevel": 2,
+  "splitsProgress": {}
+}

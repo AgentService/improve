@@ -1,0 +1,180 @@
+{
+  "_endpoint": "GET /lol-match-history/v1/games/{gameId}",
+  "_description": "Returns detailed match info with all 10 participants and timeline data (including lane/role)",
+
+  "gameId": 1234567890,
+  "gameCreation": 1704067200000,
+  "gameCreationDate": "2024-01-01T00:00:00.000Z",
+  "gameDuration": 1845,
+  "gameMode": "CLASSIC",
+  "gameType": "MATCHED_GAME",
+  "gameVersion": "14.1.123.4567",
+  "mapId": 11,
+  "platformId": "NA1",
+  "queueId": 420,
+  "seasonId": 13,
+
+  "_note_participantIdentities": "Maps participantId to player info",
+  "participantIdentities": [
+    {
+      "participantId": 1,
+      "player": {
+        "accountId": 12345678,
+        "currentAccountId": 12345678,
+        "currentPlatformId": "NA1",
+        "gameName": "Player1",
+        "matchHistoryUri": "/v1/stats/player_history/NA1/12345678",
+        "platformId": "NA1",
+        "profileIcon": 5367,
+        "puuid": "abc123-def456",
+        "summonerId": 87654321,
+        "summonerName": "Player1"
+      }
+    },
+    {
+      "participantId": 2,
+      "player": {
+        "gameName": "Player2",
+        "summonerName": "Player2",
+        "_note": "Same structure as above"
+      }
+    }
+  ],
+
+  "_note_participants": "All 10 players with full stats and timeline (lane/role)",
+  "participants": [
+    {
+      "participantId": 1,
+      "championId": 103,
+      "teamId": 100,
+      "spell1Id": 4,
+      "spell2Id": 14,
+      "highestAchievedSeasonTier": "DIAMOND",
+
+      "stats": {
+        "win": true,
+        "kills": 8,
+        "deaths": 2,
+        "assists": 12,
+        "_note": "Same structure as match-history-list stats"
+      },
+
+      "_note_timeline": "Contains lane/role for position detection",
+      "timeline": {
+        "lane": "MIDDLE",
+        "role": "SOLO",
+
+        "_note_lane_values": "TOP, JUNGLE, MIDDLE, BOTTOM",
+        "_note_role_values": "SOLO, NONE, DUO_CARRY, DUO_SUPPORT, DUO",
+        "_note_position_mapping": {
+          "TOP + SOLO": "TOP",
+          "JUNGLE + NONE": "JUNGLE",
+          "MIDDLE + SOLO": "MIDDLE",
+          "BOTTOM + DUO_CARRY": "BOTTOM (ADC)",
+          "BOTTOM + DUO_SUPPORT": "UTILITY (Support)"
+        },
+
+        "participantId": 1,
+        "creepsPerMinDeltas": {
+          "0-10": 6.5,
+          "10-20": 7.2,
+          "20-30": 5.8
+        },
+        "xpPerMinDeltas": {
+          "0-10": 450,
+          "10-20": 520,
+          "20-30": 480
+        },
+        "goldPerMinDeltas": {
+          "0-10": 350,
+          "10-20": 420,
+          "20-30": 380
+        },
+        "damageTakenPerMinDeltas": {
+          "0-10": 250,
+          "10-20": 450,
+          "20-30": 600
+        },
+        "damageTakenDiffPerMinDeltas": {
+          "0-10": -50,
+          "10-20": 100,
+          "20-30": -80
+        },
+        "csDiffPerMinDeltas": {
+          "0-10": 0.5,
+          "10-20": 1.2,
+          "20-30": -0.3
+        },
+        "xpDiffPerMinDeltas": {
+          "0-10": 20,
+          "10-20": 80,
+          "20-30": -30
+        }
+      }
+    },
+    {
+      "_note": "Example: Support player",
+      "participantId": 5,
+      "championId": 412,
+      "teamId": 100,
+      "spell1Id": 4,
+      "spell2Id": 14,
+      "timeline": {
+        "lane": "BOTTOM",
+        "role": "DUO_SUPPORT",
+        "_converts_to": "UTILITY"
+      }
+    },
+    {
+      "_note": "Example: ADC player",
+      "participantId": 4,
+      "championId": 51,
+      "teamId": 100,
+      "spell1Id": 4,
+      "spell2Id": 7,
+      "timeline": {
+        "lane": "BOTTOM",
+        "role": "DUO_CARRY",
+        "_converts_to": "BOTTOM"
+      }
+    },
+    {
+      "_note": "Example: Jungle player",
+      "participantId": 2,
+      "championId": 64,
+      "teamId": 100,
+      "spell1Id": 11,
+      "spell2Id": 4,
+      "timeline": {
+        "lane": "JUNGLE",
+        "role": "NONE",
+        "_converts_to": "JUNGLE"
+      }
+    },
+    {
+      "_note": "Example: Top player",
+      "participantId": 3,
+      "championId": 92,
+      "teamId": 100,
+      "spell1Id": 4,
+      "spell2Id": 12,
+      "timeline": {
+        "lane": "TOP",
+        "role": "SOLO",
+        "_converts_to": "TOP"
+      }
+    }
+  ],
+
+  "teams": [
+    {
+      "teamId": 100,
+      "win": "Win",
+      "_note": "Same structure as match-history-list teams"
+    },
+    {
+      "teamId": 200,
+      "win": "Fail"
+    }
+  ]
+}
